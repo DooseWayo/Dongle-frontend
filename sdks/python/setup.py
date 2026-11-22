@@ -4,6 +4,8 @@ Setup script for Dongle API Python SDK
 
 from setuptools import setup, find_packages
 
+import utils.transport
+import utils.session
 with open("README.md", "r", encoding="utf-8") as fh:
     long_description = fh.read()
 
